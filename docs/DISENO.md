@@ -1,6 +1,6 @@
 # Sistema de diseño de RestPeach
 
-<!-- peach-hijo: DISENO v1.0 -->
+<!-- peach-hijo: DISENO v1.1 -->
 > RestPeach comparte su sistema de diseño con las demás apps Peach (GitPeach, TextPeach): mismos colores,
 > componentes, atajos y tono, para que pasar de una a otra no cueste nada. Este documento aplica esas reglas a
 > RestPeach y agrega lo propio, marcado como **Propio de RestPeach**. Si cambias algo que también afecta a las
@@ -208,7 +208,7 @@ Unidad base de 2 px. Toolbar `Padding="8,6"`, botones con `Spacing="4"`, separad
 `Border Width="1" Margin="6,2"`. Barra de estado `Padding="10,3"`. Filas densas `Margin="8,2"`, árbol `+12` px
 por nivel. Diálogos `Margin="18"`, botones `MinWidth=84`, el principal primero a la derecha. Botón
 `CornerRadius=3`, `Padding="10,4"`; insignias `CornerRadius=3`, `Padding="5,1"`. `GridSplitter` de 4 px. Esquinas
-de 3 px en controles y 0 en segmentos y pestañas. Sin sombras ni degradados (salvo el logo).
+de 3 px en controles y 0 en segmentos y pestañas. Sin sombras ni degradados.
 
 ---
 
@@ -427,9 +427,12 @@ Los atajos comunes a todas las apps Peach más los de RestPeach; todos en XAML (
 
 - Glifos Unicode: `★` favorito, `✕` cerrar, `●` sin guardar, `■` carpeta, `▶` ejecutar, `▾` menú, `⋯` más,
   `?` ayuda, `✓ ✗ ! =` resultados de pruebas, `••••` secreto.
-- **Logo:** fruta verde azulada con hoja y flechas `⇄` blancas (petición y respuesta). Cada app Peach tiene su
-  fruta y color para distinguirse en la barra de tareas. Va en `app.ico`, `icon64.png` y `logo.png`; en la barra
-  de título, "Acerca de" y los estados vacíos, **nunca** en la barra de pestañas.
+- **Logo:** mosaico de 2×2 con piezas en tonos verde azulado (`#5fdcb8`, `#138a80`) y una hoja verde (`#6cc070`)
+  arriba a la derecha: dos flechas opuestas, petición y respuesta. Colores planos, sin
+  degradados. Cada app Peach tiene su color y sus piezas para distinguirse en la barra de tareas; la hoja es lo
+  que las une.
+  Va en `app.ico`, `icon64.png` y `logo.png`; en la barra de título, "Acerca de" y los estados vacíos, **nunca** en
+  la barra de pestañas.
 - El nombre es **RestPeach**, una palabra. Un fork debe usar otro nombre y logo.
 
 ---
