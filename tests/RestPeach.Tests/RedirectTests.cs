@@ -53,6 +53,8 @@ public sealed class RedirectTests : IDisposable
                     break;
             }
             var bytes = Encoding.UTF8.GetBytes(reply);
+            // Without a length the Linux listener ends an empty body twice, and the next request reads the leftover "0".
+            res.ContentLength64 = bytes.Length;
             await res.OutputStream.WriteAsync(bytes);
             res.Close();
         }
